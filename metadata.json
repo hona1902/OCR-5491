@@ -1,0 +1,5 @@
+{
+  "name": "AI Document & Image Tools",
+  "description": "A suite of AI-powered tools including PDF to Word conversion, image editing with text prompts, and detailed image analysis.",
+  "requestFramePermissions": []
+}
